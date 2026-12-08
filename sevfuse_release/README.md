@@ -47,4 +47,5 @@ The run uses a class-aware weighted image sampler, shared SegNeXt-style augmenta
 
 ## Provenance
 
-The training log does not contain the executed script's hash. `reproducibility/source_provenance.json` records the candidate pre-run script snapshot and explains the limits of that attribution. The released script uses portable path configuration and points its comparison plot to the later SegNeXt run; these release adjustments do not alter the historical metrics. No software license is included yet, so this repository is available for inspection but does not grant reuse rights.
+The training log does not contain the executed script's hash. `reproducibility/source_provenance.json` records the candidate pre-run script snapshot and explains the limits of that attribution. The released script uses portable path configuration and points its comparison plot to the later SegNeXt run; these release adjustments do not alter the historical metrics. The project code is licensed under MIT; see `LICENSE` and `THIRD_PARTY_NOTICES.md` for project and upstream attribution terms.
+
