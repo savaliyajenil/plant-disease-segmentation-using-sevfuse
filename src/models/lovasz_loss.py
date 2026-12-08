@@ -5,6 +5,9 @@ Implementation based on:
 - "Lovász-Softmax loss: A tractable surrogate for the optimization of the intersection-over-union measure in neural networks"
   by Berman et al., CVPR 2018
 - Official implementation: https://github.com/bermanmaxim/LovaszSoftmax
+
+Parts of this implementation are adapted from the upstream PyTorch implementation.
+Its copyright and MIT license are reproduced in THIRD_PARTY_NOTICES.md.
 """
 
 import torch
