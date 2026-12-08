@@ -1,4 +1,4 @@
-# SevFuse segmentation system
+# Plant disease segmentation using SevFuse
 
 This directory contains the training implementation and run metadata for the SevFuse system reported in the accompanying paper. The public code reproduces the segmentation system; the auxiliary mask-derived ordinal branch participates in training but is not presented as a validated severity-grading result.
 

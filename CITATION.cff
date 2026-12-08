@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, cite the accompanying SevFuse paper and this repository."
-title: "SevFuse plant disease segmentation reproducibility release"
+title: "Plant disease segmentation using SevFuse"
 version: "1.0.0"
 date-released: "2026-12-08"
-repository-code: "https://github.com/savaliyajenil/sevfuse-reproducibility"
+repository-code: "https://github.com/savaliyajenil/plant-disease-segmentation-using-sevfuse"
 
