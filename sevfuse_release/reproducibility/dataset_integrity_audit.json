@@ -1,0 +1,32 @@
+{
+  "manifest_records": 1580,
+  "verified_image_annotation_pairs": 1580,
+  "split_counts": {
+    "test": 291,
+    "train": 1123,
+    "val": 166
+  },
+  "source_counts": {
+    "PlantSeg": 744,
+    "Roboflow": 836
+  },
+  "disease_class_ids_present": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "missing_pairs": [],
+  "decoded_rgb_md5_mismatches": [],
+  "phash_mismatches": [],
+  "exact_duplicate_hashes_within_split": [],
+  "exact_duplicate_hashes_across_splits": [],
+  "cross_split_phash_matches_within_threshold": [],
+  "phash_hamming_threshold": 5,
+  "verification_date": "2026-12-08"
+}

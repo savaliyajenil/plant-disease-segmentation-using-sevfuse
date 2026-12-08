@@ -1,0 +1,45 @@
+{
+  "run_id": "segnext_weighted_bnupdate_200",
+  "protocol_label": "project-level SegNeXt baseline; not a literal PlantSeg reproduction",
+  "model": "SegNeXt MSCAN-L + LightHam decoder with pretrained MSCAN-L encoder",
+  "selected_epoch": 122,
+  "completed_epochs": 157,
+  "max_epochs": 200,
+  "early_stopping_patience": 35,
+  "seed": 42,
+  "eval_seed": 42,
+  "crop_size": 512,
+  "microbatch_size": 2,
+  "effective_batch_size": 16,
+  "optimizer": {
+    "type": "SGD",
+    "learning_rate": 0.001,
+    "momentum": 0.9,
+    "weight_decay": 0.0005,
+    "encoder_lr_multiplier": 0.1
+  },
+  "warmup": {
+    "updates": 500,
+    "start_factor": 0.1
+  },
+  "encoder_batchnorm_policy": "update running statistics during training",
+  "class_weight_strength": 1.0,
+  "class_weights_from_training_masks": [
+    0.48624318838119507,
+    1.138325810432434,
+    0.7293647527694702,
+    0.8920164704322815,
+    1.072008728981018,
+    0.9724863767623901,
+    0.8970256447792053,
+    2.0017635822296143,
+    0.7522485256195068,
+    1.058517575263977
+  ],
+  "sampler": "class-aware WeightedRandomSampler, power 1.0, 1120 samples per epoch",
+  "training_augmentation": "SegNeXtStyleTrainTransform shared with SevFuse",
+  "validation_test_preprocessing": "deterministic resize/pad and RGB ImageNet normalization",
+  "test_policy": "select checkpoint using validation mIoU, then evaluate test split",
+  "test_split_size": 291,
+  "test_split_prior_exposure": "inspected in prior experiments; comparison is exploratory"
+}

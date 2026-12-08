@@ -1,0 +1,21 @@
+{
+  "sevfuse_training_log": "results/Final_test_report_Sevfuse_system200/train.log",
+  "candidate_script_snapshot": "Final_Sevfuse/train_sevfuse_final_dataset.py.before_resume_fix_20261204.bak",
+  "snapshot_file_sha256": "222113a15e9be6d5068e2d661c5d588ae866c356fadd8a8d9b7a93f0c9a9b901",
+  "selection_basis": "backup timestamp precedes the 2026-12-04 run start; run log configuration and code behavior match this snapshot",
+  "limitation": "the training log did not record the executed script hash, so exact source identity cannot be proven from retained artifacts",
+  "post_run_release_adjustments": [
+    "portable path configuration through environment variables",
+    "comparison plot reads the December 3 SegNeXt run and nested test-metric schema",
+    "release README labels shared-test comparison exploratory",
+    "removed unused pilot-only command-line switches; fixed augmentation and final-test behavior remain explicit",
+    "cleaned startup label and stale development notes"
+  ],
+  "released_files_sha256": {
+    "training_script": "5778e19b00894c389140fe396cddac467d20c48e94ffcc9bf4fc7d8571c169ab",
+    "model": "717de267b08152e1d72b33df457e82e1bf9c84c21d765a8d4704012439e2b17e",
+    "augmentation": "f732a0ed2dd9c243dce363a356e3a85e8b834d28dfe19f149d736d6ce26496a0",
+    "lovasz_loss": "bacfa90a883e84b5a27eeb97741f4dfb18159fac4ddc1a373099e741ad35f3be",
+    "dataset_audit_script": "2f37be59470e1528af18964cb4a8bb79329aa6f0626f2fdc7555b6e7e9b3c284"
+  }
+}

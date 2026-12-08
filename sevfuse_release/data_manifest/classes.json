@@ -1,0 +1,30 @@
+{
+  "num_classes": 10,
+  "classes": [
+    "background",
+    "potato_early_blight",
+    "potato_late_blight",
+    "tomato_bacterial_leaf_spot",
+    "tomato_early_blight",
+    "tomato_late_blight",
+    "tomato_leaf_mold",
+    "tomato_mosaic_virus",
+    "tomato_septoria_leaf_spot",
+    "tomato_yellow_leaf_curl_virus"
+  ],
+  "roboflow_mapping": {
+    "Early Blight": 1,
+    "Late Blight": 2
+  },
+  "plantseg_mask_values": {
+    "76": "potato early blight",
+    "77": "potato late blight",
+    "97": "tomato bacterial leaf spot",
+    "98": "tomato early blight",
+    "99": "tomato late blight",
+    "100": "tomato leaf mold",
+    "101": "tomato mosaic virus",
+    "102": "tomato septoria leaf spot",
+    "103": "tomato yellow leaf curl virus"
+  }
+}

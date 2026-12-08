@@ -1,0 +1,341 @@
+2026-12-04 17:42:09,762 | Device: cuda
+2026-12-04 17:42:09,762 | GPU: NVIDIA RTX A4000  |  VRAM: 17.2 GB
+2026-12-04 17:42:09,762 | VRAM looks sufficient for batch_size=2
+2026-12-04 17:42:17,412 | Sampler: WeightedRandomSampler active (disease images favoured; power=1.00)
+2026-12-04 17:42:17,412 | Train 1123  |  Val 166  |  Test 291  |  Iters/epoch 561  |  Total iters 112200
+2026-12-04 17:42:18,697 | SevFuse params: 51.13M total  (decoder: 5.83M)  light=True
+2026-12-04 17:42:18,699 | Encoder FROZEN: 44.64M frozen, 6.49M trainable (decoder only)
+2026-12-04 17:42:18,705 | AMP: DISABLED (full float32 training)
+2026-12-04 17:42:26,818 | Optimizer: decoder_lr=6.00e-04  encoder=FROZEN  warmup=1500 iters
+2026-12-04 17:42:26,818 | Class weights (strength 0.00): 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00
+2026-12-04 17:42:26,818 | Loss weights: Lovasz=0.50  Dice=0.50  Sev=0.10  Aux=0.15  Bnd=0.05  Boundary=ON
+2026-12-04 17:42:26,818 | Training phase epochs 1 to 200  |  global epochs 1 to 200  |  Stage 1 ends at local epoch 5
+2026-12-04 17:42:26,818 | Encoder stages start unfreezing at epoch 5, every 5 epochs, lr=1.00e-05
+2026-12-04 17:44:17,112 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 17:44:44,455 |   [NEW BEST] epoch 1  mIoU=0.0911  Disease-mIoU=0.0006  saved best.pth
+2026-12-04 17:46:39,275 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 17:47:06,467 |   No improvement (1/35)  best mIoU=0.0911
+2026-12-04 17:49:00,626 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 17:49:30,353 |   [NEW BEST] epoch 3  mIoU=0.0984  Disease-mIoU=0.0099  saved best.pth
+2026-12-04 17:51:32,197 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 17:52:00,405 |   [NEW BEST] epoch 4  mIoU=0.1011  Disease-mIoU=0.0118  saved best.pth
+2026-12-04 17:52:00,722 | >>> UNFROZE MSCAN stage 4 at lr=1.00e-05 <<<
+2026-12-04 17:54:01,184 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 17:54:28,869 |   [NEW BEST] epoch 5  mIoU=0.1123  Disease-mIoU=0.0248  saved best.pth
+2026-12-04 17:56:29,262 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 17:56:57,459 |   [NEW BEST] epoch 6  mIoU=0.1242  Disease-mIoU=0.0377  saved best.pth
+2026-12-04 17:58:57,178 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 17:59:24,262 |   No improvement (1/35)  best mIoU=0.1242
+2026-12-04 18:01:23,112 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 18:01:49,847 |   No improvement (2/35)  best mIoU=0.1242
+2026-12-04 18:03:48,462 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 18:04:16,388 |   [NEW BEST] epoch 9  mIoU=0.1288  Disease-mIoU=0.0418  saved best.pth
+2026-12-04 18:04:16,788 | >>> UNFROZE MSCAN stage 3 at lr=1.00e-05 <<<
+2026-12-04 18:07:04,986 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 18:07:32,642 |   No improvement (1/35)  best mIoU=0.1288
+2026-12-04 18:10:22,518 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 18:10:50,334 |   [NEW BEST] epoch 11  mIoU=0.1317  Disease-mIoU=0.0469  saved best.pth
+2026-12-04 18:13:39,038 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 18:14:07,212 |   [NEW BEST] epoch 12  mIoU=0.1332  Disease-mIoU=0.0518  saved best.pth
+2026-12-04 18:16:55,797 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 18:17:25,608 |   [NEW BEST] epoch 13  mIoU=0.1387  Disease-mIoU=0.0532  saved best.pth
+2026-12-04 18:20:14,512 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 18:20:43,538 |   [NEW BEST] epoch 14  mIoU=0.1648  Disease-mIoU=0.0807  saved best.pth
+2026-12-04 18:20:44,267 | >>> UNFROZE MSCAN stage 2 at lr=1.00e-05 <<<
+2026-12-04 18:23:47,232 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 18:24:15,512 |   [NEW BEST] epoch 15  mIoU=0.1668  Disease-mIoU=0.0851  saved best.pth
+2026-12-04 18:27:17,762 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 18:27:45,506 |   [NEW BEST] epoch 16  mIoU=0.1835  Disease-mIoU=0.1034  saved best.pth
+2026-12-04 18:30:48,691 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 18:31:21,214 |   [NEW BEST] epoch 17  mIoU=0.2033  Disease-mIoU=0.1255  saved best.pth
+2026-12-04 18:34:25,812 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 18:34:52,936 |   No improvement (1/35)  best mIoU=0.2033
+2026-12-04 18:37:57,918 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 18:38:25,282 |   No improvement (2/35)  best mIoU=0.2033
+2026-12-04 18:38:26,051 | >>> UNFROZE MSCAN stage 1 at lr=1.00e-05 <<<
+2026-12-04 18:41:45,666 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 18:42:12,915 |   No improvement (3/35)  best mIoU=0.2033
+2026-12-04 18:45:46,284 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 18:46:16,860 |   [NEW BEST] epoch 21  mIoU=0.2055  Disease-mIoU=0.1303  saved best.pth
+2026-12-04 18:49:49,456 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 18:50:19,351 |   No improvement (1/35)  best mIoU=0.2055
+2026-12-04 18:53:51,838 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 18:54:22,134 |   [NEW BEST] epoch 23  mIoU=0.2215  Disease-mIoU=0.1469  saved best.pth
+2026-12-04 18:57:53,307 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 18:58:23,957 |   No improvement (1/35)  best mIoU=0.2215
+2026-12-04 19:01:56,449 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 19:02:26,636 |   No improvement (2/35)  best mIoU=0.2215
+2026-12-04 19:05:56,980 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 19:06:28,198 |   [NEW BEST] epoch 26  mIoU=0.2291  Disease-mIoU=0.1579  saved best.pth
+2026-12-04 19:09:58,371 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 19:10:29,412 |   [NEW BEST] epoch 27  mIoU=0.2511  Disease-mIoU=0.1798  saved best.pth
+2026-12-04 19:13:49,899 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 19:14:17,888 |   [NEW BEST] epoch 28  mIoU=0.2968  Disease-mIoU=0.2285  saved best.pth
+2026-12-04 19:17:37,986 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 19:18:05,862 |   No improvement (1/35)  best mIoU=0.2968
+2026-12-04 19:21:25,747 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 19:21:53,003 |   No improvement (2/35)  best mIoU=0.2968
+2026-12-04 19:25:15,676 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 19:25:45,207 |   No improvement (3/35)  best mIoU=0.2968
+2026-12-04 19:29:08,897 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 19:29:36,003 |   No improvement (4/35)  best mIoU=0.2968
+2026-12-04 19:32:57,017 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 19:33:23,921 |   No improvement (5/35)  best mIoU=0.2968
+2026-12-04 19:36:47,584 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 19:37:15,622 |   [NEW BEST] epoch 34  mIoU=0.3056  Disease-mIoU=0.2388  saved best.pth
+2026-12-04 19:40:35,476 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 19:41:02,532 |   No improvement (1/35)  best mIoU=0.3056
+2026-12-04 19:44:22,386 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 19:44:49,436 |   No improvement (2/35)  best mIoU=0.3056
+2026-12-04 19:48:09,129 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 19:48:36,167 |   No improvement (3/35)  best mIoU=0.3056
+2026-12-04 19:51:55,638 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 19:52:23,103 |   No improvement (4/35)  best mIoU=0.3056
+2026-12-04 19:55:43,115 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 19:56:10,211 |   No improvement (5/35)  best mIoU=0.3056
+2026-12-04 19:59:29,863 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 19:59:58,038 |   [NEW BEST] epoch 40  mIoU=0.3262  Disease-mIoU=0.2624  saved best.pth
+2026-12-04 20:03:17,966 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 20:03:45,253 |   No improvement (1/35)  best mIoU=0.3262
+2026-12-04 20:07:04,688 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 20:07:32,762 |   No improvement (2/35)  best mIoU=0.3262
+2026-12-04 20:10:52,771 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 20:11:20,038 |   No improvement (3/35)  best mIoU=0.3262
+2026-12-04 20:14:40,522 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 20:15:07,778 |   No improvement (4/35)  best mIoU=0.3262
+2026-12-04 20:18:27,984 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 20:18:55,598 |   No improvement (5/35)  best mIoU=0.3262
+2026-12-04 20:22:15,664 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 20:22:42,819 |   No improvement (6/35)  best mIoU=0.3262
+2026-12-04 20:26:02,482 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 20:26:31,693 |   [NEW BEST] epoch 47  mIoU=0.3392  Disease-mIoU=0.2747  saved best.pth
+2026-12-04 20:29:51,907 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 20:30:19,824 |   No improvement (1/35)  best mIoU=0.3392
+2026-12-04 20:33:40,459 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 20:34:07,555 |   No improvement (2/35)  best mIoU=0.3392
+2026-12-04 20:37:27,553 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 20:37:54,667 |   No improvement (3/35)  best mIoU=0.3392
+2026-12-04 20:41:14,644 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 20:41:41,774 |   No improvement (4/35)  best mIoU=0.3392
+2026-12-04 20:45:01,307 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 20:45:28,284 |   No improvement (5/35)  best mIoU=0.3392
+2026-12-04 20:48:47,960 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 20:49:14,814 |   No improvement (6/35)  best mIoU=0.3392
+2026-12-04 20:52:34,677 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 20:53:01,736 |   No improvement (7/35)  best mIoU=0.3392
+2026-12-04 20:56:20,761 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 20:56:47,970 |   No improvement (8/35)  best mIoU=0.3392
+2026-12-04 21:00:07,636 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 21:00:34,778 |   No improvement (9/35)  best mIoU=0.3392
+2026-12-04 21:03:54,212 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 21:04:21,098 |   No improvement (10/35)  best mIoU=0.3392
+2026-12-04 21:07:40,299 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 21:08:08,197 |   [NEW BEST] epoch 58  mIoU=0.3419  Disease-mIoU=0.2788  saved best.pth
+2026-12-04 21:11:27,012 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 21:11:53,907 |   No improvement (1/35)  best mIoU=0.3419
+2026-12-04 21:15:13,784 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 21:15:40,657 |   No improvement (2/35)  best mIoU=0.3419
+2026-12-04 21:19:00,068 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 21:19:27,164 |   No improvement (3/35)  best mIoU=0.3419
+2026-12-04 21:22:47,365 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 21:23:14,312 |   No improvement (4/35)  best mIoU=0.3419
+2026-12-04 21:26:33,712 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 21:27:00,591 |   No improvement (5/35)  best mIoU=0.3419
+2026-12-04 21:30:19,823 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 21:30:47,749 |   [NEW BEST] epoch 64  mIoU=0.3583  Disease-mIoU=0.2971  saved best.pth
+2026-12-04 21:34:07,900 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 21:34:34,988 |   No improvement (1/35)  best mIoU=0.3583
+2026-12-04 21:37:54,398 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 21:38:22,293 |   [NEW BEST] epoch 66  mIoU=0.3698  Disease-mIoU=0.3081  saved best.pth
+2026-12-04 21:41:41,399 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 21:42:08,439 |   No improvement (1/35)  best mIoU=0.3698
+2026-12-04 21:45:28,508 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 21:45:55,764 |   No improvement (2/35)  best mIoU=0.3698
+2026-12-04 21:49:15,382 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 21:49:42,093 |   No improvement (3/35)  best mIoU=0.3698
+2026-12-04 21:53:01,727 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 21:53:28,903 |   No improvement (4/35)  best mIoU=0.3698
+2026-12-04 21:56:48,462 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 21:57:15,432 |   No improvement (5/35)  best mIoU=0.3698
+2026-12-04 22:00:34,917 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 22:01:02,034 |   No improvement (6/35)  best mIoU=0.3698
+2026-12-04 22:04:21,501 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 22:04:48,562 |   No improvement (7/35)  best mIoU=0.3698
+2026-12-04 22:08:07,725 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 22:08:34,847 |   No improvement (8/35)  best mIoU=0.3698
+2026-12-04 22:11:54,258 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 22:12:21,153 |   No improvement (9/35)  best mIoU=0.3698
+2026-12-04 22:15:40,590 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 22:16:07,462 |   No improvement (10/35)  best mIoU=0.3698
+2026-12-04 22:19:26,943 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 22:19:54,126 |   No improvement (11/35)  best mIoU=0.3698
+2026-12-04 22:23:13,482 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 22:23:41,712 |   [NEW BEST] epoch 78  mIoU=0.3757  Disease-mIoU=0.3138  saved best.pth
+2026-12-04 22:27:01,534 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 22:27:28,451 |   No improvement (1/35)  best mIoU=0.3757
+2026-12-04 22:30:48,143 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 22:31:15,334 |   No improvement (2/35)  best mIoU=0.3757
+2026-12-04 22:34:36,021 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 22:35:03,214 |   No improvement (3/35)  best mIoU=0.3757
+2026-12-04 22:38:30,499 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 22:38:57,912 |   No improvement (4/35)  best mIoU=0.3757
+2026-12-04 22:42:17,200 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 22:42:44,212 |   No improvement (5/35)  best mIoU=0.3757
+2026-12-04 22:46:03,476 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 22:46:30,597 |   No improvement (6/35)  best mIoU=0.3757
+2026-12-04 22:49:50,225 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 22:50:17,113 |   No improvement (7/35)  best mIoU=0.3757
+2026-12-04 22:53:36,323 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 22:54:03,443 |   No improvement (8/35)  best mIoU=0.3757
+2026-12-04 22:57:22,664 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 22:57:49,747 |   No improvement (9/35)  best mIoU=0.3757
+2026-12-04 23:01:09,375 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 23:01:36,267 |   No improvement (10/35)  best mIoU=0.3757
+2026-12-04 23:04:55,753 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 23:05:22,786 |   No improvement (11/35)  best mIoU=0.3757
+2026-12-04 23:08:42,952 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 23:09:10,913 |   [NEW BEST] epoch 90  mIoU=0.3798  Disease-mIoU=0.3196  saved best.pth
+2026-12-04 23:12:30,901 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 23:12:58,177 |   No improvement (1/35)  best mIoU=0.3798
+2026-12-04 23:16:17,638 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 23:16:44,747 |   No improvement (2/35)  best mIoU=0.3798
+2026-12-04 23:20:04,386 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 23:20:31,412 |   No improvement (3/35)  best mIoU=0.3798
+2026-12-04 23:23:50,438 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 23:24:17,562 |   No improvement (4/35)  best mIoU=0.3798
+2026-12-04 23:27:36,966 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 23:28:04,105 |   No improvement (5/35)  best mIoU=0.3798
+2026-12-04 23:31:23,497 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 23:31:50,576 |   No improvement (6/35)  best mIoU=0.3798
+2026-12-04 23:35:10,034 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 23:35:37,112 |   No improvement (7/35)  best mIoU=0.3798
+2026-12-04 23:38:56,774 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 23:39:24,632 |   [NEW BEST] epoch 98  mIoU=0.3918  Disease-mIoU=0.3339  saved best.pth
+2026-12-04 23:42:44,006 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 23:43:11,355 |   No improvement (1/35)  best mIoU=0.3918
+2026-12-04 23:46:31,515 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 23:46:59,055 |   No improvement (2/35)  best mIoU=0.3918
+2026-12-04 23:50:18,512 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 23:50:45,562 |   No improvement (3/35)  best mIoU=0.3918
+2026-12-04 23:54:05,438 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 23:54:32,462 |   No improvement (4/35)  best mIoU=0.3918
+2026-12-04 23:57:52,124 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-04 23:58:20,188 |   No improvement (5/35)  best mIoU=0.3918
+2026-12-05 00:01:39,648 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 00:02:06,539 |   No improvement (6/35)  best mIoU=0.3918
+2026-12-05 00:05:26,762 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 00:05:53,812 |   No improvement (7/35)  best mIoU=0.3918
+2026-12-05 00:09:13,062 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 00:09:39,955 |   No improvement (8/35)  best mIoU=0.3918
+2026-12-05 00:13:01,043 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 00:13:28,024 |   No improvement (9/35)  best mIoU=0.3918
+2026-12-05 00:16:48,143 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 00:17:15,169 |   No improvement (10/35)  best mIoU=0.3918
+2026-12-05 00:20:34,360 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 00:21:01,413 |   No improvement (11/35)  best mIoU=0.3918
+2026-12-05 00:24:20,512 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 00:24:47,612 |   No improvement (12/35)  best mIoU=0.3918
+2026-12-05 00:28:07,268 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 00:28:34,132 |   No improvement (13/35)  best mIoU=0.3918
+2026-12-05 00:31:54,193 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 00:32:21,243 |   No improvement (14/35)  best mIoU=0.3918
+2026-12-05 00:35:40,897 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 00:36:07,903 |   No improvement (15/35)  best mIoU=0.3918
+2026-12-05 00:39:26,997 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 00:39:54,197 |   No improvement (16/35)  best mIoU=0.3918
+2026-12-05 00:43:13,303 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 00:43:40,982 |   [NEW BEST] epoch 115  mIoU=0.4140  Disease-mIoU=0.3556  saved best.pth
+2026-12-05 00:47:00,986 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 00:47:27,936 |   No improvement (1/35)  best mIoU=0.4140
+2026-12-05 00:50:47,505 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 00:51:14,447 |   No improvement (2/35)  best mIoU=0.4140
+2026-12-05 00:54:34,020 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 00:55:01,140 |   No improvement (3/35)  best mIoU=0.4140
+2026-12-05 00:58:20,771 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 00:58:47,632 |   No improvement (4/35)  best mIoU=0.4140
+2026-12-05 01:02:07,516 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 01:02:34,543 |   No improvement (5/35)  best mIoU=0.4140
+2026-12-05 01:05:54,215 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 01:06:21,097 |   No improvement (6/35)  best mIoU=0.4140
+2026-12-05 01:09:40,725 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 01:10:07,610 |   No improvement (7/35)  best mIoU=0.4140
+2026-12-05 01:13:35,016 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 01:14:04,715 |   No improvement (8/35)  best mIoU=0.4140
+2026-12-05 01:17:36,742 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 01:18:06,660 |   No improvement (9/35)  best mIoU=0.4140
+2026-12-05 01:21:39,149 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 01:22:08,962 |   No improvement (10/35)  best mIoU=0.4140
+2026-12-05 01:25:42,886 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 01:26:12,838 |   No improvement (11/35)  best mIoU=0.4140
+2026-12-05 01:29:44,017 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 01:30:13,624 |   No improvement (12/35)  best mIoU=0.4140
+2026-12-05 01:33:45,051 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 01:34:15,315 |   No improvement (13/35)  best mIoU=0.4140
+2026-12-05 01:37:39,298 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 01:38:06,182 |   No improvement (14/35)  best mIoU=0.4140
+2026-12-05 01:41:25,623 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 01:41:52,712 |   No improvement (15/35)  best mIoU=0.4140
+2026-12-05 01:45:12,314 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 01:45:39,228 |   No improvement (16/35)  best mIoU=0.4140
+2026-12-05 01:48:58,847 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 01:49:25,898 |   No improvement (17/35)  best mIoU=0.4140
+2026-12-05 01:52:45,565 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 01:53:12,542 |   No improvement (18/35)  best mIoU=0.4140
+2026-12-05 01:56:32,072 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 01:56:59,162 |   No improvement (19/35)  best mIoU=0.4140
+2026-12-05 02:00:18,607 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 02:00:45,657 |   No improvement (20/35)  best mIoU=0.4140
+2026-12-05 02:04:04,682 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 02:04:31,600 |   No improvement (21/35)  best mIoU=0.4140
+2026-12-05 02:07:50,582 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 02:08:17,503 |   No improvement (22/35)  best mIoU=0.4140
+2026-12-05 02:11:36,698 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 02:12:03,612 |   No improvement (23/35)  best mIoU=0.4140
+2026-12-05 02:15:22,791 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 02:15:49,734 |   No improvement (24/35)  best mIoU=0.4140
+2026-12-05 02:19:09,111 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 02:19:36,069 |   No improvement (25/35)  best mIoU=0.4140
+2026-12-05 02:22:55,262 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 02:23:22,327 |   No improvement (26/35)  best mIoU=0.4140
+2026-12-05 02:26:41,974 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 02:27:08,977 |   No improvement (27/35)  best mIoU=0.4140
+2026-12-05 02:30:27,888 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 02:30:54,967 |   No improvement (28/35)  best mIoU=0.4140
+2026-12-05 02:34:14,653 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 02:34:41,713 |   No improvement (29/35)  best mIoU=0.4140
+2026-12-05 02:38:00,940 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 02:38:28,050 |   No improvement (30/35)  best mIoU=0.4140
+2026-12-05 02:41:47,486 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 02:42:14,576 |   No improvement (31/35)  best mIoU=0.4140
+2026-12-05 02:45:33,784 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 02:46:00,858 |   No improvement (32/35)  best mIoU=0.4140
+2026-12-05 02:49:20,318 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 02:49:47,366 |   No improvement (33/35)  best mIoU=0.4140
+2026-12-05 02:53:06,413 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 02:53:33,513 |   No improvement (34/35)  best mIoU=0.4140
+2026-12-05 02:56:52,912 | Recalibrated encoder BatchNorm statistics from 40 unaugmented training batches
+2026-12-05 02:57:19,798 |   No improvement (35/35)  best mIoU=0.4140
+2026-12-05 02:57:20,643 | Early stopping at epoch 150. Best mIoU=0.4140 @ epoch 115
+2026-12-05 02:57:20,643 | Training finished. Best val mIoU=0.4140 @ epoch 115
+2026-12-05 02:57:20,643 | Loading best checkpoint for test evaluation...
+2026-12-05 02:57:54,065 | ============================================================
+2026-12-05 02:57:54,065 | TEST RESULTS (SevFuse)
+2026-12-05 02:57:54,065 | ============================================================
+2026-12-05 02:57:54,065 | mIoU          : 0.4104
+2026-12-05 02:57:54,065 | Disease mIoU  : 0.3513
+2026-12-05 02:57:54,065 | mDice         : 0.5512
+2026-12-05 02:57:54,065 | Pixel Acc     : 0.9292
+2026-12-05 02:57:54,065 | Disease F1    : 0.5046
+2026-12-05 02:57:54,065 | ----------------------------------------
+2026-12-05 02:57:54,065 |   background                               IoU=0.9418
+2026-12-05 02:57:54,065 |   potato_early_blight                      IoU=0.3928
+2026-12-05 02:57:54,065 |   potato_late_blight                       IoU=0.5002
+2026-12-05 02:57:54,065 |   tomato_bacterial_leaf_spot               IoU=0.2512
+2026-12-05 02:57:54,065 |   tomato_early_blight                      IoU=0.4770
+2026-12-05 02:57:54,065 |   tomato_late_blight                       IoU=0.4099
+2026-12-05 02:57:54,065 |   tomato_leaf_mold                         IoU=0.4995
+2026-12-05 02:57:54,065 |   tomato_mosaic_virus                      IoU=0.2452
+2026-12-05 02:57:54,065 |   tomato_septoria_leaf_spot                IoU=0.0894
+2026-12-05 02:57:54,065 |   tomato_yellow_leaf_curl_virus            IoU=0.2969
+2026-12-05 02:57:59,178 | All plots saved to <PROJECT_ROOT>\results\Final_test_report_Sevfuse_system200\plots
+2026-12-05 02:57:59,178 | Run complete.

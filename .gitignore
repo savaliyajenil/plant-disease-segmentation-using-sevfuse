@@ -1,0 +1,16 @@
+# Local datasets, pretrained weights, and generated outputs
+SegNeXt/data/
+SegNeXt/pretrained/
+results/
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+Thumbs.db
+.DS_Store
